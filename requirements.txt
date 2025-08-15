@@ -1,0 +1,6 @@
+cassandra-driver
+pyspark
+kafka-python
+requests
+scikit-learn
+pandas
